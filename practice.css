@@ -1,0 +1,124 @@
+
+  body {
+    font-family: Arial, sans-serif;
+  }
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #333;
+    display: flex;
+  }
+  nav ul li {
+    position: relative;
+  }
+  nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+  }
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #555;
+    min-width: 150px;
+  }
+  .dropdown-menu li a {
+    padding: 10px 20px;
+  }
+  #follower-dot {
+    width: 20px;
+    height: 20px;
+    background-color: #00ff99; /* A vibrant green color */
+    border-radius: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    pointer-events: none; /* Allows clicks to pass through to elements underneath */
+    transition: transform 0.1s ease; /* Smooths the movement */
+  }
+      
+  .card-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  .card {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card.highlight {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  #target-box {
+    width: 200px;
+    height: 150px;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* user-select: none; Prevents text selection on right-click */
+  }
+  #custom-menu {
+    position: absolute;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    padding: 5px;
+  }
+  #custom-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  #custom-menu li button {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  #custom-menu li button:hover {
+    background-color: #f0f0f0;
+  }
+  .hidden {
+    display: none;
+  }
+
+  #dropZone {
+    width: 300px;
+    height: 200px;
+    border: 3px dashed #888;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px auto;
+    transition: background 0.3s, border-color 0.3s;
+  }
+  #dropZone.dragover {
+    background: #e0ffe0;
+    border-color: #4caf50;
+    color: #000;
+  }
+  #fileList {
+    margin-top: 15px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+  }
+  
